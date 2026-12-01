@@ -1,4 +1,4 @@
-import { $, api, esc, ymd, addDays } from './site.js';
+import { $, api, esc, ymd, addDays, isMainSite } from './site.js';
 import qrcode from './vendor/qrcode.js';
 
 // SVG QR code for a link; type 0 picks the smallest size that fits
@@ -45,6 +45,9 @@ async function loadFreeNodes() {
     mirrors = data.mirrors || [];
   } catch {}
   renderMirrors(mirrors);
+  // 单个节点 only on the main site; 分站 (mirror node IPs, third-party mirrors) keep them hidden
+  if (!isMainSite()) return;
+  for (const el of document.querySelectorAll('[data-main-only]')) el.hidden = false;
   if (!nodes.length) {
     box.innerHTML = '<div class="notice warn">免费节点暂时无法加载，请稍后刷新，或使用上面的订阅链接。</div>';
     return;
