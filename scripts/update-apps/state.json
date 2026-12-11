@@ -66,11 +66,11 @@
     "updated": "2026-11-17T03:12:20.418Z"
   },
   "android-nthlink.zip": {
-    "version": "7.3.3",
+    "version": "7.4.1",
     "files": [
-      "nthlink-7.3.3-release.apk"
+      "nthlink-7.4.1-release.apk"
     ],
-    "updated": "2026-12-02T16:14:37.181Z"
+    "updated": "2026-12-11T10:20:23.626Z"
   },
   "windows-nthlink.zip": {
     "version": "7.6.2.0",
@@ -80,18 +80,18 @@
     "updated": "2026-12-02T16:15:05.494Z"
   },
   "windows-chrome.zip": {
-    "version": "https://dl.google.com/tag/s/installdataindex/update2/installers/ChromeStandaloneSetup64.exe|\"73e1ec8-3c1aab87\"|Tue, 01 Dec 2026 19:52:57 GMT|174348720",
+    "version": "https://dl.google.com/tag/s/installdataindex/update2/installers/ChromeStandaloneSetup64.exe|\"73fd332-3c1aab87\"|Thu, 10 Dec 2026 20:11:13 GMT|175186864",
     "files": [
       "ChromeStandaloneSetup64.exe"
     ],
-    "updated": "2026-12-02T16:15:19.167Z"
+    "updated": "2026-12-11T10:20:40.916Z"
   },
   "mac-chrome.zip": {
-    "version": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg|\"73e2a74\"|Tue, 01 Dec 2026 19:58:34 GMT|289280846",
+    "version": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg|\"73fe111\"|Thu, 10 Dec 2026 20:12:48 GMT|290812534",
     "files": [
       "googlechrome.dmg"
     ],
-    "updated": "2026-12-02T16:15:41.291Z"
+    "updated": "2026-12-11T10:21:02.982Z"
   },
   "android-ooni.zip": {
     "version": "394",
@@ -123,26 +123,26 @@
     "updated": "2026-11-19T00:52:45.364Z"
   },
   "android-tor.zip": {
-    "version": "16.0.3",
+    "version": "16.0.4",
     "files": [
-      "tor-browser-android-armv7-16.0.3.apk",
-      "tor-browser-android-aarch64-16.0.3.apk"
+      "tor-browser-android-armv7-16.0.4.apk",
+      "tor-browser-android-aarch64-16.0.4.apk"
     ],
-    "updated": "2026-12-02T16:16:26.401Z"
+    "updated": "2026-12-11T10:21:36.733Z"
   },
   "windows-tor.zip": {
-    "version": "16.0.3",
+    "version": "16.0.4",
     "files": [
-      "tor-browser-windows-x86_64-portable-16.0.3.exe"
+      "tor-browser-windows-x86_64-portable-16.0.4.exe"
     ],
-    "updated": "2026-12-02T16:17:04.242Z"
+    "updated": "2026-12-11T10:21:55.979Z"
   },
   "mac-tor.zip": {
-    "version": "16.0.3",
+    "version": "16.0.4",
     "files": [
-      "tor-browser-macos-16.0.3.dmg"
+      "tor-browser-macos-16.0.4.dmg"
     ],
-    "updated": "2026-12-02T16:17:31.005Z"
+    "updated": "2026-12-11T10:22:21.767Z"
   },
   "windows-warpplus.zip": {
     "version": "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.9.4083.0|\"c680a1a3343e0a415dd9ffd701ea524a-1\"||68591616",
@@ -203,18 +203,18 @@
     "updated": "2026-11-17T03:15:15.680Z"
   },
   "linux-chrome.zip": {
-    "version": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb|\"73e2129\"|Wed, 02 Dec 2026 14:20:46 GMT|152350628",
+    "version": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb|\"73fce04\"|Fri, 11 Dec 2026 09:14:58 GMT|151925020",
     "files": [
       "google-chrome-stable_current_amd64.deb"
     ],
-    "updated": "2026-12-02T16:18:03.049Z"
+    "updated": "2026-12-11T10:22:37.413Z"
   },
   "linux-tor.zip": {
-    "version": "16.0.3",
+    "version": "16.0.4",
     "files": [
-      "tor-browser-linux-x86_64-16.0.3.tar.xz"
+      "tor-browser-linux-x86_64-16.0.4.tar.xz"
     ],
-    "updated": "2026-12-02T16:18:15.822Z"
+    "updated": "2026-12-11T10:22:53.573Z"
   },
   "android-ceno.zip": {
     "version": "v2.12.4",
@@ -255,32 +255,32 @@
     "updated": "2026-11-21T01:36:38.683Z"
   },
   "android-syncthing.zip": {
-    "version": "v2.1.7.1",
+    "version": "v2.2.0.0",
     "files": [
-      "com.github.catfriend1.syncthingfork_release_v2.1.7.1.apk"
+      "com.github.catfriend1.syncthingfork_release_v2.2.0.0.apk"
     ],
-    "updated": "2026-12-02T16:18:23.508Z"
+    "updated": "2026-12-11T10:23:02.650Z"
   },
   "windows-syncthing.zip": {
-    "version": "v2.1.7",
+    "version": "v2.2.0",
     "files": [
-      "syncthing-windows-amd64-v2.1.7.zip"
+      "syncthing-windows-amd64-v2.2.0.zip"
     ],
-    "updated": "2026-11-01T23:41:01.250Z"
+    "updated": "2026-12-11T10:23:06.750Z"
   },
   "mac-syncthing.zip": {
-    "version": "v2.1.6-1",
+    "version": "v2.2.0-1",
     "files": [
-      "Syncthing-2.1.6-1.dmg"
+      "Syncthing-2.2.0-1.dmg"
     ],
-    "updated": "2026-10-08T02:46:56.569Z"
+    "updated": "2026-12-11T10:23:12.254Z"
   },
   "linux-syncthing.zip": {
-    "version": "v2.1.7",
+    "version": "v2.2.0",
     "files": [
-      "syncthing_2.1.7_amd64.deb"
+      "syncthing_2.2.0_amd64.deb"
     ],
-    "updated": "2026-11-01T23:41:03.942Z"
+    "updated": "2026-12-11T10:23:16.789Z"
   },
   "android-i2p.zip": {
     "version": "i2p-2.14.0",
@@ -311,11 +311,11 @@
     "updated": "2026-11-17T03:17:32.853Z"
   },
   "windows-jami.zip": {
-    "version": "https://dl.jami.net/windows/jami.release.x64.msi|\"b2e6000-6607cf5f584e2\"|Tue, 17 Nov 2026 18:21:18 GMT|187588608",
+    "version": "https://dl.jami.net/windows/jami.release.x64.msi|\"af32000-661d4d2755a07\"|Fri, 04 Dec 2026 20:35:52 GMT|183705600",
     "files": [
       "jami.release.x64.msi"
     ],
-    "updated": "2026-11-19T01:13:10.352Z"
+    "updated": "2026-12-11T10:23:44.421Z"
   },
   "mac-jami.zip": {
     "version": "https://dl.jami.net/mac_osx/jami.dmg|\"1728550c-65ff70c593e40\"|Wed, 11 Nov 2026 02:35:29 GMT|388519180",
@@ -474,11 +474,11 @@
     "updated": "2026-11-21T01:35:10.314Z"
   },
   "android-chrome.zip": {
-    "version": "Android_Arm64@1760234",
+    "version": "Android_Arm64@1769600",
     "files": [
       "chrome-android.zip"
     ],
-    "updated": "2026-12-02T16:19:36.658Z"
+    "updated": "2026-12-11T10:24:18.709Z"
   },
   "android-fcitx5.zip": {
     "version": "0.1.3",
