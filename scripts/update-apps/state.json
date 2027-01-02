@@ -1,17 +1,17 @@
 {
   "android-hiddify.zip": {
-    "version": "v5.9.15",
+    "version": "v6.5.0",
     "files": [
       "Hiddify-Android-universal.apk"
     ],
-    "updated": "2026-12-02T16:14:06.971Z"
+    "updated": "2027-01-02T01:14:09.198Z"
   },
   "windows-hiddify.zip": {
-    "version": "v5.9.15",
+    "version": "v6.5.0",
     "files": [
       "Hiddify-Windows-Setup-x64.exe"
     ],
-    "updated": "2026-12-02T16:14:12.818Z"
+    "updated": "2027-01-02T01:14:17.125Z"
   },
   "mac-hiddify.zip": {
     "version": "v5.9.15",
@@ -59,11 +59,11 @@
     "updated": "2026-11-01T23:36:18.798Z"
   },
   "android-clash.zip": {
-    "version": "v2.11.38",
+    "version": "v2.11.39",
     "files": [
-      "cmfa-2.11.38-meta-universal-release.apk"
+      "cmfa-2.11.39-meta-universal-release.apk"
     ],
-    "updated": "2026-12-20T23:38:41.948Z"
+    "updated": "2027-01-02T01:15:47.902Z"
   },
   "android-nthlink.zip": {
     "version": "7.4.1",
@@ -73,25 +73,25 @@
     "updated": "2026-12-11T10:20:23.626Z"
   },
   "windows-nthlink.zip": {
-    "version": "7.6.2.0",
+    "version": "7.6.4.0",
     "files": [
-      "nthLink_Installer_x64_7.6.2.0.exe"
+      "nthLink_Installer_x64_7.6.4.0.exe"
     ],
-    "updated": "2026-12-02T16:15:05.494Z"
+    "updated": "2027-01-02T01:16:28.406Z"
   },
   "windows-chrome.zip": {
-    "version": "https://dl.google.com/tag/s/installdataindex/update2/installers/ChromeStandaloneSetup64.exe|\"756c0ed-3c1aab87\"|Fri, 18 Dec 2026 16:47:56 GMT|175455664",
+    "version": "https://dl.google.com/tag/s/installdataindex/update2/installers/ChromeStandaloneSetup64.exe|\"756c0ed-3c1aab87\"|Mon, 21 Dec 2026 18:51:44 GMT|175455664",
     "files": [
       "ChromeStandaloneSetup64.exe"
     ],
-    "updated": "2026-12-20T23:38:54.352Z"
+    "updated": "2027-01-02T01:16:44.401Z"
   },
   "mac-chrome.zip": {
-    "version": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg|\"756c4be\"|Thu, 17 Dec 2026 19:48:46 GMT|291133112",
+    "version": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg|\"756c4be\"|Mon, 21 Dec 2026 18:52:19 GMT|291133112",
     "files": [
       "googlechrome.dmg"
     ],
-    "updated": "2026-12-20T23:39:25.619Z"
+    "updated": "2027-01-02T01:17:28.261Z"
   },
   "android-ooni.zip": {
     "version": "394",
@@ -101,18 +101,18 @@
     "updated": "2026-11-17T03:13:03.792Z"
   },
   "windows-ooni.zip": {
-    "version": "v6.3.1",
+    "version": "v6.3.2",
     "files": [
-      "OONI-Probe-6.3.1.exe"
+      "OONI-Probe-6.3.2.exe"
     ],
-    "updated": "2026-11-17T03:13:21.486Z"
+    "updated": "2027-01-02T01:19:43.730Z"
   },
   "mac-ooni.zip": {
-    "version": "v6.3.1",
+    "version": "v6.3.2",
     "files": [
-      "OONI-Probe-6.3.1.dmg"
+      "OONI-Probe-6.3.2.dmg"
     ],
-    "updated": "2026-11-17T03:13:45.398Z"
+    "updated": "2027-01-02T01:20:15.955Z"
   },
   "android-orbot.zip": {
     "version": "17.9.8-RC-1-tor-0.4.9.17",
@@ -203,11 +203,11 @@
     "updated": "2026-12-20T23:39:48.208Z"
   },
   "linux-chrome.zip": {
-    "version": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb|\"756caed\"|Sun, 20 Dec 2026 19:56:50 GMT|151773312",
+    "version": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb|\"756caed\"|Fri, 01 Jan 2027 22:19:44 GMT|151773312",
     "files": [
       "google-chrome-stable_current_amd64.deb"
     ],
-    "updated": "2026-12-20T23:39:58.934Z"
+    "updated": "2027-01-02T01:20:44.155Z"
   },
   "linux-tor.zip": {
     "version": "16.0.4",
@@ -446,39 +446,39 @@
     "updated": "2026-11-17T03:19:29.228Z"
   },
   "android-karing.zip": {
-    "version": "v1.2.28.3100",
+    "version": "v1.2.29.3212",
     "files": [
-      "karing_1.2.28.3100_android_arm.apk"
+      "karing_1.2.29.3212_android_arm.apk"
     ],
-    "updated": "2026-12-20T23:38:12.348Z"
+    "updated": "2027-01-02T01:14:47.848Z"
   },
   "windows-karing.zip": {
-    "version": "v1.2.28.3100",
+    "version": "v1.2.29.3212",
     "files": [
-      "karing_1.2.28.3100_windows_x64.zip"
+      "karing_1.2.29.3212_windows_x64.zip"
     ],
-    "updated": "2026-12-20T23:38:19.064Z"
+    "updated": "2027-01-02T01:15:07.712Z"
   },
   "mac-karing.zip": {
-    "version": "v1.2.28.3100",
+    "version": "v1.2.29.3212",
     "files": [
-      "karing_1.2.28.3100_macos_universal.dmg"
+      "karing_1.2.29.3212_macos_universal.dmg"
     ],
-    "updated": "2026-12-20T23:38:31.200Z"
+    "updated": "2027-01-02T01:15:19.711Z"
   },
   "linux-karing.zip": {
-    "version": "v1.2.28.3100",
+    "version": "v1.2.29.3212",
     "files": [
-      "karing_1.2.28.3100_linux_amd64.deb"
+      "karing_1.2.29.3212_linux_amd64.deb"
     ],
-    "updated": "2026-12-20T23:39:39.015Z"
+    "updated": "2027-01-02T01:20:30.527Z"
   },
   "android-chrome.zip": {
-    "version": "Android_Arm64@1778724",
+    "version": "Android_Arm64@1785337",
     "files": [
       "chrome-android.zip"
     ],
-    "updated": "2026-12-20T23:42:54.249Z"
+    "updated": "2027-01-02T01:22:09.813Z"
   },
   "android-fcitx5.zip": {
     "version": "0.1.3",
@@ -489,11 +489,11 @@
     "updated": "2026-11-10T03:58:53.360Z"
   },
   "android-trime.zip": {
-    "version": "v3.3.13",
+    "version": "v3.3.14",
     "files": [
-      "com.osfans.trime-v3.3.13-0-gb5cad1a4-arm64-v8a-release.apk"
+      "com.osfans.trime-v3.3.14-0-g09f3b729-arm64-v8a-release.apk"
     ],
-    "updated": "2026-11-10T03:58:55.551Z"
+    "updated": "2027-01-02T01:22:13.840Z"
   },
   "windows-rime.zip": {
     "version": "0.18.0",
